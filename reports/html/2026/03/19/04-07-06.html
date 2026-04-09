@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+
+<style>
+
+body {
+    font-family: Arial;
+    background: #0f172a;
+    color: white;
+    padding: 40px;
+}
+
+/* PAGE BREAK */
+.page-break {
+    page-break-after: always;
+}
+
+/* CARD */
+.card {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+/* FLEX */
+.flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.grid {
+    display: flex;
+    gap: 20px;
+}
+
+/* SCORE BOX */
+.score-box {
+    width: 80px;
+    height: 80px;
+    border: 2px solid #22c55e;
+    text-align: center;
+    font-size: 32px;
+    line-height: 80px;
+    border-radius: 10px;
+}
+
+/* MODULE BOX */
+.module-box {
+    flex: 1;
+    text-align: center;
+}
+
+.score {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th, td {
+    padding: 10px;
+    border-bottom: 1px solid #334155;
+}
+
+.ok { color: #22c55e; }
+.bad { color: #ef4444; }
+
+</style>
+
+</head>
+
+<body>
+
+<!-- ================= PAGE 1 ================= -->
+
+<div class="card">
+
+    <h1>📊 Rapport d'Audit</h1>
+
+    <div class="flex">
+
+        <div>
+            <p><strong>Site :</strong> https://google.com</p>
+            <p><strong>IP :</strong> ********</p>
+            <p><strong>Mode :</strong> n0</p>
+        </div>
+
+        <div class="score-box">
+            A
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ================= RESUME ================= -->
+
+<div class="card">
+    <h2>🧾 Résumé</h2>
+
+    <p>
+        Votre site présente un bon niveau global de sécurité et de performance.
+        Certaines améliorations sont recommandées pour atteindre un niveau optimal.
+    </p>
+</div>
+
+<!-- ================= MODULES ================= -->
+
+<div class="grid">
+
+    <div class="card module-box">
+        <h3>🔐 HTTP</h3>
+        <p class="score">17</p>
+    </div>
+
+    <div class="card module-box">
+        <h3>🔒 SSL</h3>
+        <p class="score">100</p>
+    </div>
+
+    <div class="card module-box">
+        <h3>⚡ PageSpeed</h3>
+        <p class="score">80</p>
+    </div>
+
+</div>
+
+<div class="page-break"></div>
+
+<!-- ================= PAGE 2 HTTP ================= -->
+
+<h1>🔐 Analyse HTTP</h1>
+
+<div class="card">
+
+
+<table>
+<tr>
+    <th>Header</th>
+    <th>Status</th>
+    <th>Valeur</th>
+    <th>Recommandation</th>
+</tr>
+
+
+<tr>
+    <td>Content-Security-Policy</td>
+    <td class="bad">
+        ****
+    </td>
+    <td>ab****nt</td>
+    <td>Dé****SS</td>
+</tr>
+
+<tr>
+    <td>X-Frame-Options</td>
+    <td class="bad">
+        ****
+    </td>
+    <td>SA****IN</td>
+    <td>Ut****ng</td>
+</tr>
+
+<tr>
+    <td>Strict-Transport-Security</td>
+    <td class="bad">
+        ****
+    </td>
+    <td>ab****nt</td>
+    <td>Ac****PS</td>
+</tr>
+
+<tr>
+    <td>X-Content-Type-Options</td>
+    <td class="bad">
+        ****
+    </td>
+    <td>ab****nt</td>
+    <td>Aj****ng</td>
+</tr>
+
+<tr>
+    <td>Referrer-Policy</td>
+    <td class="bad">
+        ****
+    </td>
+    <td>ab****nt</td>
+    <td>Dé****cy</td>
+</tr>
+
+<tr>
+    <td>Permissions-Policy</td>
+    <td class="bad">
+        ****
+    </td>
+    <td>ab****nt</td>
+    <td>Li****ur</td>
+</tr>
+
+</table>
+
+
+</div>
+
+<div class="page-break"></div>
+
+<!-- ================= PAGE 3 SSL ================= -->
+
+<h1>🔒 Analyse SSL</h1>
+
+<div class="card">
+
+
+<table>
+<tr>
+    <th>Champ</th>
+    <th>Valeur</th>
+    <th>Status</th>
+</tr>
+
+
+<tr>
+    <td>common_name</td>
+    <td>*.****om</td>
+    <td class="bad">
+        ****
+    </td>
+</tr>
+
+<tr>
+    <td>issuer</td>
+    <td>Go****es</td>
+    <td class="bad">
+        ****
+    </td>
+</tr>
+
+<tr>
+    <td>expiration_date</td>
+    <td>20****27</td>
+    <td class="bad">
+        ****
+    </td>
+</tr>
+
+</table>
+
+
+</div>
+
+<div class="page-break"></div>
+
+<!-- ================= PAGE 4 PAGESPEED ================= -->
+
+<h1>⚡ Analyse Performance</h1>
+
+<div class="card">
+
+
+<table>
+<tr>
+    <th>Métrique</th>
+    <th>Valeur</th>
+</tr>
+
+
+<tr>
+    <td>LCP</td>
+    <td>4.**** s</td>
+</tr>
+
+<tr>
+    <td>CLS</td>
+    <td>0.****09</td>
+</tr>
+
+<tr>
+    <td>FCP</td>
+    <td>2.**** s</td>
+</tr>
+
+<tr>
+    <td>Speed Index</td>
+    <td>3.**** s</td>
+</tr>
+
+</table>
+
+
+</div>
+
+</body>
+</html>

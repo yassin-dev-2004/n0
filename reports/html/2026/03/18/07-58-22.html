@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+
+<style>
+
+body {
+    font-family: "Segoe UI", Arial;
+    background: linear-gradient(135deg, #020617, #0f172a);
+    color: white;
+    padding: 40px;
+}
+
+/* HEADER */
+.header {
+    margin-bottom: 40px;
+}
+
+h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #94a3b8;
+}
+
+/* CARD */
+.card {
+    background: #1e293b;
+    border-radius: 14px;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.3);
+}
+
+/* GRID */
+.grid {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.box {
+    flex: 1;
+    background: #020617;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+}
+
+/* SCORE */
+.score {
+    font-size: 40px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.ok { color: #22c55e; }
+.weak { color: #ef4444; }
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th {
+    text-align: left;
+    padding: 12px;
+    background: #020617;
+}
+
+td {
+    padding: 10px;
+    border-bottom: 1px solid #334155;
+}
+
+tr:hover {
+    background: rgba(255,255,255,0.03);
+}
+
+/* TITRES */
+.section-title {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="header">
+    <h1>📊 Rapport d'Analyse Sécurité & Performance</h1>
+    <p class="subtitle">Audit automatique du site web</p>
+</div>
+
+<!-- INFOS -->
+<div class="card">
+    <h2>🌐 URL analysée</h2>
+    <p>https://google.com</p>
+</div>
+
+<!-- ================= SCORE GLOBAL ================= -->
+
+<div class="grid">
+
+    <div class="box">
+        <h3>🔐 HTTP</h3>
+        
+            <div class="score">17</div>
+        
+    </div>
+
+    <div class="box">
+        <h3>🔒 SSL</h3>
+        
+            <div class="score">100</div>
+        
+    </div>
+
+    <div class="box">
+        <h3>⚡ PageSpeed</h3>
+        
+            <div class="score">80</div>
+        
+    </div>
+
+</div>
+
+<!-- ================= HTTP ================= -->
+
+<div class="card">
+    <h2 class="section-title">🔐 Analyse HTTP Headers</h2>
+
+    
+    <table>
+        <tr>
+            <th>Header</th>
+            <th>Status</th>
+            <th>Valeur</th>
+            <th>Recommandation</th>
+        </tr>
+
+        
+        <tr>
+            <td>Content-Security-Policy</td>
+
+            <td class="weak">
+                WEAK
+            </td>
+
+            <td>absent</td>
+
+            <td>Définir une Content-Security-Policy pour éviter XSS</td>
+        </tr>
+        
+        <tr>
+            <td>X-Frame-Options</td>
+
+            <td class="ok">
+                OK
+            </td>
+
+            <td>SAMEORIGIN</td>
+
+            <td>Utiliser DENY ou SAMEORIGIN pour éviter clickjacking</td>
+        </tr>
+        
+        <tr>
+            <td>Strict-Transport-Security</td>
+
+            <td class="weak">
+                WEAK
+            </td>
+
+            <td>absent</td>
+
+            <td>Activer HSTS pour forcer HTTPS</td>
+        </tr>
+        
+        <tr>
+            <td>X-Content-Type-Options</td>
+
+            <td class="weak">
+                WEAK
+            </td>
+
+            <td>absent</td>
+
+            <td>Ajouter nosniff pour éviter MIME sniffing</td>
+        </tr>
+        
+        <tr>
+            <td>Referrer-Policy</td>
+
+            <td class="weak">
+                WEAK
+            </td>
+
+            <td>absent</td>
+
+            <td>Définir une Referrer-Policy</td>
+        </tr>
+        
+        <tr>
+            <td>Permissions-Policy</td>
+
+            <td class="weak">
+                WEAK
+            </td>
+
+            <td>absent</td>
+
+            <td>Limiter les permissions navigateur</td>
+        </tr>
+        
+    </table>
+
+    
+</div>
+
+<!-- ================= SSL ================= -->
+
+<div class="card">
+    <h2 class="section-title">🔒 Analyse SSL</h2>
+
+    
+    <table>
+        <tr>
+            <th>Champ</th>
+            <th>Valeur</th>
+            <th>Status</th>
+        </tr>
+
+        
+        <tr>
+            <td>common_name</td>
+            <td>*.google.com</td>
+            <td class="ok">
+                OK
+            </td>
+        </tr>
+        
+        <tr>
+            <td>issuer</td>
+            <td>Google Trust Services</td>
+            <td class="ok">
+                OK
+            </td>
+        </tr>
+        
+        <tr>
+            <td>expiration_date</td>
+            <td>2026-04-27</td>
+            <td class="ok">
+                OK
+            </td>
+        </tr>
+        
+    </table>
+
+    
+</div>
+
+<!-- ================= PAGESPEED ================= -->
+
+<div class="card">
+    <h2 class="section-title">⚡ Performance (PageSpeed)</h2>
+
+    
+    <table>
+        <tr>
+            <th>Métrique</th>
+            <th>Valeur</th>
+        </tr>
+
+        
+        <tr>
+            <td>LCP</td>
+            <td>1.9 s</td>
+        </tr>
+        
+        <tr>
+            <td>CLS</td>
+            <td>0.023</td>
+        </tr>
+        
+        <tr>
+            <td>FCP</td>
+            <td>1.7 s</td>
+        </tr>
+        
+        <tr>
+            <td>Speed Index</td>
+            <td>1.7 s</td>
+        </tr>
+        
+    </table>
+
+    
+</div>
+
+</body>
+</html>

@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+
+<style>
+
+/* ===== FORCE BACKGROUND PDF ===== */
+@page {
+    size: A4;
+    margin: 0;
+    background: #0b1120;
+}
+
+html {
+    background: #0b1120;
+}
+
+body {
+    margin: 0;
+    background: #0b1120;
+    color: #e2e8f0;
+    font-family: Arial, sans-serif;
+}
+
+/* ===== PAGE ===== */
+.page {
+    background: #0b1120;
+    padding: 60px;
+}
+
+/* ===== HEADER ===== */
+.header {
+    display: flex;
+    gap: 50px;
+}
+
+/* LEFT */
+.left-box {
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 12px;
+    width: 260px;
+}
+
+.left-box h3 {
+    font-size: 13px;
+    color: #93c5fd;
+}
+
+.left-box p {
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.line {
+    height: 1px;
+    background: #334155;
+    margin: 10px 0;
+}
+
+/* RIGHT */
+.right {
+    flex: 1;
+}
+
+.title {
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.desc {
+    color: #94a3b8;
+    margin: 20px 0;
+}
+
+/* STATS */
+.stats {
+    display: flex;
+    gap: 50px;
+    margin-top: 30px;
+}
+
+.stat {
+    text-align: center;
+}
+
+.big {
+    font-size: 50px;
+    font-weight: bold;
+}
+
+/* ===== TABLE ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: #1e293b;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th {
+    background: #0f172a;
+    color: #38bdf8;
+    padding: 12px;
+    text-align: left;
+}
+
+td {
+    padding: 10px;
+    border-bottom: 1px solid #334155;
+}
+
+.ok { color: #22c55e; }
+.bad { color: #ef4444; }
+
+/* ===== TITRES ===== */
+h1 {
+    color: #38bdf8;
+}
+
+/* ===== PAGE BREAK ===== */
+.page-break {
+    page-break-after: always;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- ================= PAGE 1 ================= -->
+<div class="page">
+
+<div class="header">
+
+    <!-- LEFT -->
+    <div class="left-box">
+        <h3>URL Analysée</h3>
+        <p>https://tato.com</p>
+
+        <div class="line"></div>
+
+        <h3>Date</h3>
+        <p>19/03/2026 09:01</p>
+
+        <div class="line"></div>
+
+        <h3>Analyste</h3>
+        <p>Scanner</p>
+
+        <div class="line"></div>
+
+        <h3>Fréquence</h3>
+        <p>Mensuel</p>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="right">
+
+        <div class="title">
+            Rapport d'Analyse de Sécurité & Performance
+        </div>
+
+        <div class="desc">
+            Analyse complète du site incluant HTTP, SSL et performance.
+        </div>
+
+        <div class="stats">
+            <div class="stat">
+                <div class="big">3</div>
+                <div>Modules</div>
+            </div>
+
+            <div class="stat">
+                <div class="big">B</div>
+                <div>Score</div>
+            </div>
+
+            <div class="stat">
+                <div class="big">100</div>
+                <div>Points</div>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+</div>
+
+<div class="page-break"></div>
+
+<!-- ================= HTTP ================= -->
+<div class="page">
+
+<h1>🔐 Analyse HTTP</h1>
+
+<table>
+<tr>
+    <th>Header</th>
+    <th>Status</th>
+    <th>Valeur</th>
+</tr>
+
+
+<tr>
+    <td>Content-Security-Policy</td>
+    <td class="ok">OK</td>
+    <td>upgrade-insecure-requests</td>
+</tr>
+
+<tr>
+    <td>X-Frame-Options</td>
+    <td class="bad">WEAK</td>
+    <td>absent</td>
+</tr>
+
+<tr>
+    <td>Strict-Transport-Security</td>
+    <td class="bad">WEAK</td>
+    <td>absent</td>
+</tr>
+
+<tr>
+    <td>X-Content-Type-Options</td>
+    <td class="bad">WEAK</td>
+    <td>absent</td>
+</tr>
+
+<tr>
+    <td>Referrer-Policy</td>
+    <td class="bad">WEAK</td>
+    <td>absent</td>
+</tr>
+
+<tr>
+    <td>Permissions-Policy</td>
+    <td class="bad">WEAK</td>
+    <td>absent</td>
+</tr>
+
+
+</table>
+
+</div>
+
+<div class="page-break"></div>
+
+<!-- ================= SSL ================= -->
+<div class="page">
+
+<h1>🔒 Analyse SSL</h1>
+
+<table>
+<tr>
+    <th>Champ</th>
+    <th>Valeur</th>
+</tr>
+
+
+<tr>
+    <td>common_name</td>
+    <td>tato.com</td>
+</tr>
+
+<tr>
+    <td>issuer</td>
+    <td>Let's Encrypt</td>
+</tr>
+
+<tr>
+    <td>expiration_date</td>
+    <td>2026-04-26</td>
+</tr>
+
+
+</table>
+
+</div>
+
+<div class="page-break"></div>
+
+<!-- ================= PAGESPEED ================= -->
+<div class="page">
+
+<h1>⚡ Analyse Performance</h1>
+
+<table>
+<tr>
+    <th>Métrique</th>
+    <th>Valeur</th>
+</tr>
+
+
+<tr>
+    <td>LCP</td>
+    <td>2.4 s</td>
+</tr>
+
+<tr>
+    <td>CLS</td>
+    <td>0</td>
+</tr>
+
+<tr>
+    <td>FCP</td>
+    <td>1.0 s</td>
+</tr>
+
+<tr>
+    <td>Speed Index</td>
+    <td>2.8 s</td>
+</tr>
+
+
+</table>
+
+</div>
+
+</body>
+</html>

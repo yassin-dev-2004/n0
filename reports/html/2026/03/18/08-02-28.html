@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+
+<style>
+
+body {
+    font-family: "Segoe UI", Arial;
+    background: #0f172a;
+    color: white;
+    padding: 40px;
+}
+
+/* PAGE BREAK */
+.page-break {
+    page-break-after: always;
+}
+
+/* CARD */
+.card {
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+/* TITRES */
+h1 { font-size: 32px; }
+h2 { margin-top: 20px; }
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 10px;
+    border-bottom: 1px solid #334155;
+}
+
+.ok { color: #22c55e; }
+.weak { color: #ef4444; }
+
+</style>
+
+</head>
+
+<body>
+
+<!-- ================= PAGE 1 ================= -->
+
+<h1>📊 Rapport d'Audit</h1>
+
+<div class="card">
+    <h2>🌐 URL analysée</h2>
+    <p>https://google.com</p>
+</div>
+
+<div class="card">
+    <h2>📈 Résumé</h2>
+    <p>HTTP Score : 17</p>
+    <p>SSL Score : 100</p>
+    <p>PageSpeed Score : 77</p>
+</div>
+
+<div class="page-break"></div>
+
+<!-- ================= PAGE 2 ================= -->
+
+<h1>🔐 Analyse HTTP</h1>
+
+<div class="card">
+
+
+<table>
+<tr>
+    <th>Header</th>
+    <th>Status</th>
+    <th>Valeur</th>
+    <th>Recommandation</th>
+</tr>
+
+
+<tr>
+    <td>Content-Security-Policy</td>
+    <td class="weak">
+        WEAK
+    </td>
+    <td>absent</td>
+    <td>Définir une Content-Security-Policy pour éviter XSS</td>
+</tr>
+
+<tr>
+    <td>X-Frame-Options</td>
+    <td class="ok">
+        OK
+    </td>
+    <td>SAMEORIGIN</td>
+    <td>Utiliser DENY ou SAMEORIGIN pour éviter clickjacking</td>
+</tr>
+
+<tr>
+    <td>Strict-Transport-Security</td>
+    <td class="weak">
+        WEAK
+    </td>
+    <td>absent</td>
+    <td>Activer HSTS pour forcer HTTPS</td>
+</tr>
+
+<tr>
+    <td>X-Content-Type-Options</td>
+    <td class="weak">
+        WEAK
+    </td>
+    <td>absent</td>
+    <td>Ajouter nosniff pour éviter MIME sniffing</td>
+</tr>
+
+<tr>
+    <td>Referrer-Policy</td>
+    <td class="weak">
+        WEAK
+    </td>
+    <td>absent</td>
+    <td>Définir une Referrer-Policy</td>
+</tr>
+
+<tr>
+    <td>Permissions-Policy</td>
+    <td class="weak">
+        WEAK
+    </td>
+    <td>absent</td>
+    <td>Limiter les permissions navigateur</td>
+</tr>
+
+
+</table>
+
+
+</div>
+
+<div class="page-break"></div>
+
+<!-- ================= PAGE 3 ================= -->
+
+<h1>🔒 Analyse SSL</h1>
+
+<div class="card">
+
+
+<table>
+<tr>
+    <th>Champ</th>
+    <th>Valeur</th>
+    <th>Status</th>
+</tr>
+
+
+<tr>
+    <td>common_name</td>
+    <td>*.google.com</td>
+    <td class="ok">
+        OK
+    </td>
+</tr>
+
+<tr>
+    <td>issuer</td>
+    <td>Google Trust Services</td>
+    <td class="ok">
+        OK
+    </td>
+</tr>
+
+<tr>
+    <td>expiration_date</td>
+    <td>2026-04-27</td>
+    <td class="ok">
+        OK
+    </td>
+</tr>
+
+
+</table>
+
+
+</div>
+
+<div class="page-break"></div>
+
+<!-- ================= PAGE 4 ================= -->
+
+<h1>⚡ Analyse PageSpeed</h1>
+
+<div class="card">
+
+
+<table>
+<tr>
+    <th>Métrique</th>
+    <th>Valeur</th>
+</tr>
+
+
+<tr>
+    <td>LCP</td>
+    <td>1.9 s</td>
+</tr>
+
+<tr>
+    <td>CLS</td>
+    <td>0.023</td>
+</tr>
+
+<tr>
+    <td>FCP</td>
+    <td>1.7 s</td>
+</tr>
+
+<tr>
+    <td>Speed Index</td>
+    <td>1.7 s</td>
+</tr>
+
+
+</table>
+
+
+</div>
+
+</body>
+</html>

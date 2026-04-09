@@ -1,0 +1,15 @@
+{
+    "url": "https://google.com",
+    "results": {
+        "http": {
+            "Content-Security-Policy": "WEAK",
+            "X-Frame-Options": "OK",
+            "Strict-Transport-Security": "WEAK",
+            "X-Content-Type-Options": "WEAK",
+            "Referrer-Policy": "WEAK",
+            "Permissions-Policy": "WEAK"
+        },
+        "ssl": "r\u00e9sultat de ssl",
+        "pagespeed": "r\u00e9sultat de pagespeed"
+    }
+}

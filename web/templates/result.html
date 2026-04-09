@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+
+body {
+    background: #020617;
+    color: white;
+    font-family: Arial;
+    padding: 40px;
+}
+
+/* BOX */
+.box {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+/* ERROR */
+.error {
+    color: red;
+    font-size: 20px;
+}
+
+/* IFRAME */
+iframe {
+    width: 100%;
+    height: 500px;
+    border: none;
+    background: white;
+}
+
+a {
+    color: #38bdf8;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>🔍 Résultat du scan</h1>
+
+<p><strong>URL :</strong> {{ url }}</p>
+
+{% if error %}
+    <div class="error">
+        ❌ {{ error }}
+    </div>
+{% else %}
+
+   <div class="box">
+    <h3>Preview :</h3>
+
+    {% if html and "html" in html %}
+        <iframe srcdoc="{{ html }}"></iframe>
+    {% else %}
+        <p>⚠️ Impossible d'afficher le site (protection sécurité)</p>
+    {% endif %}
+
+    <br><br>
+
+    <a href="{{ url }}" target="_blank">
+        🔗 Ouvrir le site dans un nouvel onglet
+    </a>
+</div>
+
+{% endif %}
+
+<br>
+
+<a href="/scan">🔙 Nouveau scan</a>
+
+</body>
+</html>

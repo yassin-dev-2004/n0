@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+
+<style>
+
+/* ================= GLOBAL ================= */
+body {
+    font-family: "Segoe UI", Arial;
+    margin: 0;
+}
+
+/* ================= PAGE 1 ================= */
+.page1 {
+    background: #5b5b5b;
+    color: #e5e7eb;
+    padding: 60px;
+    min-height: 100vh;
+}
+
+/* CONTENEUR CENTRÉ */
+.hero {
+    display: flex;
+    gap: 60px;
+    max-width: 1100px;
+    margin: 0 auto;
+    align-items: flex-start;
+}
+
+/* LEFT CARD */
+.left-card {
+    background: #1e293b;
+    padding: 30px;
+    border-radius: 20px;
+    width: 260px;
+}
+
+.left-card h3 {
+    margin: 0;
+    font-size: 14px;
+    color: #cbd5f5;
+}
+
+.left-card p {
+    margin: 8px 0 15px;
+    font-weight: bold;
+}
+
+.left-card hr {
+    border: 0;
+    border-top: 1px solid #374151;
+    margin: 15px 0;
+}
+
+/* RIGHT */
+.right-content {
+    flex: 1;
+}
+
+/* TITLE */
+.main-title {
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* TEXT */
+.description {
+    color: #d1d5db;
+    max-width: 600px;
+    margin-bottom: 40px;
+}
+
+/* STATS */
+.stats {
+    display: flex;
+    gap: 50px;
+}
+
+.stat {
+    text-align: center;
+}
+
+.big {
+    font-size: 48px;
+    font-weight: bold;
+}
+
+.label {
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.sub {
+    font-size: 12px;
+    color: #9ca3af;
+}
+
+/* ================= PAGE NORMAL ================= */
+.page {
+    background: white;
+    color: #1e293b;
+    padding: 40px;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th {
+    background: #f1f5f9;
+    padding: 10px;
+    text-align: left;
+}
+
+td {
+    padding: 10px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.ok { color: green; }
+.bad { color: red; }
+
+/* PAGE BREAK */
+.page-break {
+    page-break-after: always;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- ================= PAGE 1 ================= -->
+<div class="page1">
+
+<div class="hero">
+
+    <!-- LEFT -->
+    <div class="left-card">
+        <h3>URL Analysée</h3>
+        <p>https://google.com</p>
+
+        <hr>
+
+        <h3>Date du Rapport</h3>
+        <p>19/03/2026 08:02</p>
+
+        <hr>
+
+        <h3>Analyste</h3>
+        <p>Audit Scanner</p>
+
+        <hr>
+
+        <h3>Fréquence</h3>
+        <p>Mensuel</p>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="right-content">
+
+        <h1 class="main-title">
+            Rapport d'Analyse de Sécurité & Performance
+        </h1>
+
+        <p class="description">
+            Ce rapport présente une analyse complète de l'URL cible,
+            incluant les headers HTTP, le certificat SSL et les performances.
+        </p>
+
+        <div class="stats">
+
+            <div class="stat">
+                <div class="big">3</div>
+                <div class="label">Modules d'Analyse</div>
+                <div class="sub">Headers - SSL - PageSpeed</div>
+            </div>
+
+            <div class="stat">
+                <div class="big">B</div>
+                <div class="label">Note Globale</div>
+                <div class="sub">Évaluation sécurité</div>
+            </div>
+
+            <div class="stat">
+                <div class="big">100</div>
+                <div class="label">Points de Contrôle</div>
+                <div class="sub">Indicateurs surveillés</div>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</div>
+
+<div class="page-break"></div>
+
+<!-- ================= HTTP ================= -->
+<div class="page">
+
+<h1>🔐 Analyse HTTP</h1>
+
+
+<table>
+<tr>
+    <th>Header</th>
+    <th>Status</th>
+    <th>Valeur</th>
+</tr>
+
+
+<tr>
+    <td>Content-Security-Policy</td>
+    <td class="bad">
+        WEAK
+    </td>
+    <td>absent</td>
+</tr>
+
+<tr>
+    <td>X-Frame-Options</td>
+    <td class="ok">
+        OK
+    </td>
+    <td>SAMEORIGIN</td>
+</tr>
+
+<tr>
+    <td>Strict-Transport-Security</td>
+    <td class="bad">
+        WEAK
+    </td>
+    <td>absent</td>
+</tr>
+
+<tr>
+    <td>X-Content-Type-Options</td>
+    <td class="bad">
+        WEAK
+    </td>
+    <td>absent</td>
+</tr>
+
+<tr>
+    <td>Referrer-Policy</td>
+    <td class="bad">
+        WEAK
+    </td>
+    <td>absent</td>
+</tr>
+
+<tr>
+    <td>Permissions-Policy</td>
+    <td class="bad">
+        WEAK
+    </td>
+    <td>absent</td>
+</tr>
+
+</table>
+
+
+</div>
+
+<div class="page-break"></div>
+
+<!-- ================= SSL ================= -->
+<div class="page">
+
+<h1>🔒 Analyse SSL</h1>
+
+
+<table>
+<tr>
+    <th>Champ</th>
+    <th>Valeur</th>
+</tr>
+
+
+<tr>
+    <td>common_name</td>
+    <td>*.google.com</td>
+</tr>
+
+<tr>
+    <td>issuer</td>
+    <td>Google Trust Services</td>
+</tr>
+
+<tr>
+    <td>expiration_date</td>
+    <td>2026-04-27</td>
+</tr>
+
+</table>
+
+
+</div>
+
+<div class="page-break"></div>
+
+<!-- ================= PAGESPEED ================= -->
+<div class="page">
+
+<h1>⚡ Analyse Performance</h1>
+
+
+<table>
+<tr>
+    <th>Métrique</th>
+    <th>Valeur</th>
+</tr>
+
+
+<tr>
+    <td>LCP</td>
+    <td>1.6 s</td>
+</tr>
+
+<tr>
+    <td>CLS</td>
+    <td>0</td>
+</tr>
+
+<tr>
+    <td>FCP</td>
+    <td>1.6 s</td>
+</tr>
+
+<tr>
+    <td>Speed Index</td>
+    <td>1.6 s</td>
+</tr>
+
+</table>
+
+
+</div>
+
+</body>
+</html>

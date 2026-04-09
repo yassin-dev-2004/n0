@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+
+<style>
+
+body {
+    font-family: Arial;
+    background: linear-gradient(135deg, #020617, #0f172a);
+    color: white;
+    padding: 40px;
+}
+
+/* TITRE */
+h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+/* CARD */
+.card {
+    background: rgba(30,41,59,0.8);
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    box-shadow: 0 0 20px rgba(0,255,255,0.05);
+}
+
+/* FLEX */
+.flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* GRID */
+.grid {
+    display: flex;
+    gap: 20px;
+}
+
+/* SCORE GLOBAL */
+.score-box {
+    width: 100px;
+    height: 100px;
+    border-radius: 15px;
+    background: linear-gradient(135deg, #22c55e, #16a34a);
+    text-align: center;
+    font-size: 40px;
+    line-height: 100px;
+    font-weight: bold;
+}
+
+/* MODULE BOX */
+.module-box {
+    flex: 1;
+    text-align: center;
+    background: linear-gradient(135deg, #020617, #1e293b);
+    padding: 20px;
+    border-radius: 12px;
+}
+
+/* SCORE */
+.score {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    text-align: left;
+    color: #94a3b8;
+    padding: 10px;
+}
+
+td {
+    padding: 10px;
+    border-bottom: 1px solid #1e293b;
+}
+
+/* STATUS */
+.ok { color: #22c55e; }
+.bad { color: #ef4444; }
+
+/* PAGE BREAK */
+.page-break {
+    page-break-after: always;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- ================= PAGE 1 ================= -->
+
+<h1>📊 Rapport d'Analyse</h1>
+
+<div class="card flex">
+
+    <div>
+        <p><strong>🌐 URL :</strong> https://google.com</p>
+        <p><strong>📅 Date :</strong> 19/03/2026 04:18</p>
+        <p><strong>📦 Modules :</strong> HTTP • SSL • PageSpeed</p>
+    </div>
+
+    <div class="score-box">
+        C
+    </div>
+
+</div>
+
+<div class="card">
+    <h2>🧾 Synthèse</h2>
+    <p>
+        Analyse globale de sécurité et performance du site.
+        Des améliorations sont recommandées pour optimiser la note finale.
+    </p>
+</div>
+
+<!-- ================= MODULES ================= -->
+
+<div class="grid">
+
+    <div class="module-box">
+        <h3>🔐 HTTP</h3>
+        <p class="score">17</p>
+    </div>
+
+    <div class="module-box">
+        <h3>🔒 SSL</h3>
+        <p class="score">100</p>
+    </div>
+
+    <div class="module-box">
+        <h3>⚡ PageSpeed</h3>
+        <p class="score">73</p>
+    </div>
+
+</div>
+
+<div class="page-break"></div>
+
+<!-- ================= HTTP ================= -->
+
+<h1>🔐 Analyse HTTP</h1>
+
+<div class="card">
+
+
+<table>
+<tr>
+    <th>Header</th>
+    <th>Status</th>
+    <th>Valeur</th>
+</tr>
+
+
+<tr>
+    <td>Content-Security-Policy</td>
+    <td class="bad">
+        ****
+    </td>
+    <td>ab****nt</td>
+</tr>
+
+<tr>
+    <td>X-Frame-Options</td>
+    <td class="bad">
+        ****
+    </td>
+    <td>SA****IN</td>
+</tr>
+
+<tr>
+    <td>Strict-Transport-Security</td>
+    <td class="bad">
+        ****
+    </td>
+    <td>ab****nt</td>
+</tr>
+
+<tr>
+    <td>X-Content-Type-Options</td>
+    <td class="bad">
+        ****
+    </td>
+    <td>ab****nt</td>
+</tr>
+
+<tr>
+    <td>Referrer-Policy</td>
+    <td class="bad">
+        ****
+    </td>
+    <td>ab****nt</td>
+</tr>
+
+<tr>
+    <td>Permissions-Policy</td>
+    <td class="bad">
+        ****
+    </td>
+    <td>ab****nt</td>
+</tr>
+
+</table>
+
+
+</div>
+
+<div class="page-break"></div>
+
+<!-- ================= SSL ================= -->
+
+<h1>🔒 Analyse SSL</h1>
+
+<div class="card">
+
+
+<table>
+<tr>
+    <th>Champ</th>
+    <th>Valeur</th>
+</tr>
+
+
+<tr>
+    <td>common_name</td>
+    <td>*.****om</td>
+</tr>
+
+<tr>
+    <td>issuer</td>
+    <td>Go****es</td>
+</tr>
+
+<tr>
+    <td>expiration_date</td>
+    <td>20****27</td>
+</tr>
+
+</table>
+
+
+</div>
+
+<div class="page-break"></div>
+
+<!-- ================= PAGESPEED ================= -->
+
+<h1>⚡ Performance</h1>
+
+<div class="card">
+
+
+<table>
+<tr>
+    <th>Métrique</th>
+    <th>Valeur</th>
+</tr>
+
+
+<tr>
+    <td>LCP</td>
+    <td>3.**** s</td>
+</tr>
+
+<tr>
+    <td>CLS</td>
+    <td>0.****09</td>
+</tr>
+
+<tr>
+    <td>FCP</td>
+    <td>2.**** s</td>
+</tr>
+
+<tr>
+    <td>Speed Index</td>
+    <td>3.**** s</td>
+</tr>
+
+</table>
+
+
+</div>
+
+</body>
+</html>

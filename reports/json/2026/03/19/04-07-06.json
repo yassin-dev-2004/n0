@@ -1,0 +1,70 @@
+{
+    "url": "https://google.com",
+    "results": {
+        "http": {
+            "score": 17,
+            "details": {
+                "Content-Security-Policy": {
+                    "status": "****",
+                    "value": "ab****nt",
+                    "recommendation": "D\u00e9****SS"
+                },
+                "X-Frame-Options": {
+                    "status": "****",
+                    "value": "SA****IN",
+                    "recommendation": "Ut****ng"
+                },
+                "Strict-Transport-Security": {
+                    "status": "****",
+                    "value": "ab****nt",
+                    "recommendation": "Ac****PS"
+                },
+                "X-Content-Type-Options": {
+                    "status": "****",
+                    "value": "ab****nt",
+                    "recommendation": "Aj****ng"
+                },
+                "Referrer-Policy": {
+                    "status": "****",
+                    "value": "ab****nt",
+                    "recommendation": "D\u00e9****cy"
+                },
+                "Permissions-Policy": {
+                    "status": "****",
+                    "value": "ab****nt",
+                    "recommendation": "Li****ur"
+                }
+            }
+        },
+        "ssl": {
+            "score": 100,
+            "details": {
+                "common_name": {
+                    "value": "*.****om",
+                    "status": "****",
+                    "recommendation": "Le****me"
+                },
+                "issuer": {
+                    "value": "Go****es",
+                    "status": "****",
+                    "recommendation": "Ce****de"
+                },
+                "expiration_date": {
+                    "value": "20****27",
+                    "status": "****",
+                    "recommendation": "Re****on"
+                }
+            }
+        },
+        "pagespeed": {
+            "score": 80,
+            "details": {
+                "LCP": "4.****\u00a0s",
+                "CLS": "0.****09",
+                "FCP": "2.****\u00a0s",
+                "Speed Index": "3.****\u00a0s"
+            }
+        }
+    },
+    "mode": "n0"
+}

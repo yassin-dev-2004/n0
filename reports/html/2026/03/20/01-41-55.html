@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+
+<style>
+@page { size: A4; margin: 0; }
+
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #020617;
+    color: #e2e8f0;
+}
+
+.page {
+    min-height: 100vh;
+    padding: 50px;
+    background: #020617;
+}
+
+/* badge */
+.badge {
+    display: inline-block;
+    border: 1px solid #10b981;
+    color: #10b981;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+/* layout */
+.header {
+    display: flex;
+    gap: 40px;
+}
+
+.left {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 15px;
+    width: 230px;
+}
+
+.line {
+    height: 1px;
+    background: #334155;
+    margin: 10px 0;
+}
+
+.title {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.desc {
+    color: #94a3b8;
+    margin: 10px 0;
+}
+
+/* stats */
+.stats {
+    display: flex;
+    gap: 30px;
+    margin-top: 25px;
+}
+
+.big {
+    font-size: 40px;
+    font-weight: bold;
+}
+
+/* score */
+.score {
+    margin-top: 20px;
+    font-size: 24px;
+    color: #10b981;
+}
+
+/* cards */
+.cards {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.card {
+    flex: 1;
+    background: #1e293b;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+/* table */
+table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+    background: #1e293b;
+}
+
+th, td {
+    padding: 10px;
+}
+
+th {
+    color: #38bdf8;
+}
+
+.ok { color: #22c55e; }
+.bad { color: #ef4444; }
+
+.page-break {
+    page-break-after: always;
+}
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+<div class="page">
+<div class="header">
+
+<div class="left">
+    <b>URL</b><br>https://tato.com
+    <div class="line"></div>
+    <b>Date</b><br>20/03/2026 01:41
+    <div class="line"></div>
+    <b>Analyste</b><br>Scanner
+</div>
+
+<div>
+    <div class="badge">🛡 RAPPORT WEB</div>
+
+    <div class="title">
+        Rapport Sécurité & Performance
+    </div>
+
+    <div class="desc">
+        Analyse simple du site (HTTP, SSL, vitesse)
+    </div>
+
+    <div class="stats">
+        <div><div class="big">3</div>Modules</div>
+        <div><div class="big">B</div>Score</div>
+        <div><div class="big">100</div>Points</div>
+    </div>
+
+    <div class="score">
+        Score global : 71%
+    </div>
+</div>
+
+</div>
+</div>
+
+<div class="page-break"></div>
+
+<!-- SYNTHÈSE -->
+<div class="page">
+<h2>📊 Synthèse</h2>
+
+<div class="cards">
+    <div class="card">HTTP<br>17</div>
+    <div class="card">SSL<br>100</div>
+    <div class="card">Speed<br>98</div>
+</div>
+
+</div>
+
+<div class="page-break"></div>
+
+<!-- HTTP -->
+<div class="page">
+<h2>HTTP</h2>
+
+<table>
+<tr><th>Header</th><th>Status</th><th>Valeur</th></tr>
+
+<tr>
+<td>Content-Security-Policy</td>
+<td class="ok">OK</td>
+<td>upgrade-insecure-requests</td>
+</tr>
+
+<tr>
+<td>X-Frame-Options</td>
+<td class="bad">WEAK</td>
+<td>absent</td>
+</tr>
+
+<tr>
+<td>Strict-Transport-Security</td>
+<td class="bad">WEAK</td>
+<td>absent</td>
+</tr>
+
+<tr>
+<td>X-Content-Type-Options</td>
+<td class="bad">WEAK</td>
+<td>absent</td>
+</tr>
+
+<tr>
+<td>Referrer-Policy</td>
+<td class="bad">WEAK</td>
+<td>absent</td>
+</tr>
+
+<tr>
+<td>Permissions-Policy</td>
+<td class="bad">WEAK</td>
+<td>absent</td>
+</tr>
+
+</table>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,103 @@
+{
+    "url": "https://google.com",
+    "results": {
+        "http": {
+            "score": 17,
+            "details": {
+                "Content-Security-Policy": {
+                    "status": "WEAK",
+                    "value": "absent",
+                    "recommendation": "D\u00e9finir une Content-Security-Policy pour \u00e9viter XSS"
+                },
+                "X-Frame-Options": {
+                    "status": "OK",
+                    "value": "SAMEORIGIN",
+                    "recommendation": "Utiliser DENY ou SAMEORIGIN pour \u00e9viter clickjacking"
+                },
+                "Strict-Transport-Security": {
+                    "status": "WEAK",
+                    "value": "absent",
+                    "recommendation": "Activer HSTS pour forcer HTTPS"
+                },
+                "X-Content-Type-Options": {
+                    "status": "WEAK",
+                    "value": "absent",
+                    "recommendation": "Ajouter nosniff pour \u00e9viter MIME sniffing"
+                },
+                "Referrer-Policy": {
+                    "status": "WEAK",
+                    "value": "absent",
+                    "recommendation": "D\u00e9finir une Referrer-Policy"
+                },
+                "Permissions-Policy": {
+                    "status": "WEAK",
+                    "value": "absent",
+                    "recommendation": "Limiter les permissions navigateur"
+                }
+            }
+        },
+        "ssl": {
+            "score": 100,
+            "details": {
+                "common_name": {
+                    "value": "*.google.com",
+                    "status": "OK",
+                    "recommendation": "Le certificat doit avoir un Common Name"
+                },
+                "issuer": {
+                    "value": "Google Trust Services",
+                    "status": "OK",
+                    "recommendation": "Certificat doit \u00eatre \u00e9mis par une autorit\u00e9 valide"
+                },
+                "expiration_date": {
+                    "value": "2026-04-27",
+                    "status": "OK",
+                    "recommendation": "Renouveler le certificat avant expiration"
+                }
+            }
+        },
+        "pagespeed": {
+            "error": {
+                "code": 403,
+                "message": "PageSpeed Insights API has not been used in project 407129522857 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/pagespeedonline.googleapis.com/overview?project=407129522857 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.",
+                "errors": [
+                    {
+                        "message": "PageSpeed Insights API has not been used in project 407129522857 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/pagespeedonline.googleapis.com/overview?project=407129522857 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.",
+                        "domain": "usageLimits",
+                        "reason": "accessNotConfigured",
+                        "extendedHelp": "https://console.developers.google.com"
+                    }
+                ],
+                "status": "PERMISSION_DENIED",
+                "details": [
+                    {
+                        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+                        "reason": "SERVICE_DISABLED",
+                        "domain": "googleapis.com",
+                        "metadata": {
+                            "activationUrl": "https://console.developers.google.com/apis/api/pagespeedonline.googleapis.com/overview?project=407129522857",
+                            "service": "pagespeedonline.googleapis.com",
+                            "containerInfo": "407129522857",
+                            "consumer": "projects/407129522857",
+                            "serviceTitle": "PageSpeed Insights API"
+                        }
+                    },
+                    {
+                        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+                        "locale": "en-US",
+                        "message": "PageSpeed Insights API has not been used in project 407129522857 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/pagespeedonline.googleapis.com/overview?project=407129522857 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."
+                    },
+                    {
+                        "@type": "type.googleapis.com/google.rpc.Help",
+                        "links": [
+                            {
+                                "description": "Google developers console API activation",
+                                "url": "https://console.developers.google.com/apis/api/pagespeedonline.googleapis.com/overview?project=407129522857"
+                            }
+                        ]
+                    }
+                ]
+            }
+        }
+    }
+}

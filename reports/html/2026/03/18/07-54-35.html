@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+
+<style>
+body {
+    font-family: Arial;
+    background: #0f172a;
+    color: white;
+    padding: 40px;
+}
+
+.card {
+    background: #1e293b;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+.ok { color: #22c55e; }
+.weak { color: #ef4444; }
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+td, th {
+    padding: 8px;
+    border-bottom: 1px solid #334155;
+}
+</style>
+
+</head>
+<body>
+
+<h1>📊 Rapport</h1>
+
+<div class="card">
+    <h2>🌐 URL</h2>
+    <p>https://google.com</p>
+</div>
+
+<!-- ================= HTTP ================= -->
+
+<div class="card">
+    <h2>🔐 HTTP</h2>
+
+    
+    <table>
+        <tr>
+            <th>Header</th>
+            <th>Status</th>
+            <th>Valeur</th>
+        </tr>
+
+        
+        <tr>
+            <td>Content-Security-Policy</td>
+            <td class="weak">
+                WEAK
+            </td>
+            <td>absent</td>
+        </tr>
+        
+        <tr>
+            <td>X-Frame-Options</td>
+            <td class="ok">
+                OK
+            </td>
+            <td>SAMEORIGIN</td>
+        </tr>
+        
+        <tr>
+            <td>Strict-Transport-Security</td>
+            <td class="weak">
+                WEAK
+            </td>
+            <td>absent</td>
+        </tr>
+        
+        <tr>
+            <td>X-Content-Type-Options</td>
+            <td class="weak">
+                WEAK
+            </td>
+            <td>absent</td>
+        </tr>
+        
+        <tr>
+            <td>Referrer-Policy</td>
+            <td class="weak">
+                WEAK
+            </td>
+            <td>absent</td>
+        </tr>
+        
+        <tr>
+            <td>Permissions-Policy</td>
+            <td class="weak">
+                WEAK
+            </td>
+            <td>absent</td>
+        </tr>
+        
+    </table>
+
+    
+</div>
+
+<!-- ================= SSL ================= -->
+
+<div class="card">
+    <h2>🔒 SSL</h2>
+
+    
+        
+            <p><strong>common_name</strong> : *.google.com</p>
+        
+            <p><strong>issuer</strong> : Google Trust Services</p>
+        
+            <p><strong>expiration_date</strong> : 2026-04-27</p>
+        
+    
+</div>
+
+<!-- ================= PAGESPEED ================= -->
+
+<div class="card">
+    <h2>⚡ Performance</h2>
+
+    
+        
+            <p><strong>LCP</strong> : 6.6 s</p>
+        
+            <p><strong>CLS</strong> : 0</p>
+        
+            <p><strong>FCP</strong> : 2.8 s</p>
+        
+            <p><strong>Speed Index</strong> : 2.8 s</p>
+        
+    
+</div>
+
+</body>
+</html>

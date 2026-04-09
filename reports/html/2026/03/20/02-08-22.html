@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+
+<style>
+
+/* ===== PDF ===== */
+@page {
+    size: A4;
+    margin: 0;
+}
+
+/* ===== GLOBAL ===== */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #020617;
+    color: #e2e8f0;
+    zoom: 0.85;
+}
+
+/* ===== PAGE 1 (NORMAL) ===== */
+.page {
+    min-height: 100vh;
+    padding: 50px;
+    box-sizing: border-box;
+    background: linear-gradient(135deg, #020617, #0f172a);
+}
+
+/* ===== PAGE WOW (PAGE 2+) ===== */
+.page-wow {
+    min-height: 100vh;
+    padding: 50px;
+    box-sizing: border-box;
+
+    background:
+        radial-gradient(circle at 15% 20%, rgba(56,189,248,0.15), transparent 40%),
+        radial-gradient(circle at 85% 25%, rgba(16,185,129,0.15), transparent 40%),
+        radial-gradient(circle at 50% 80%, rgba(59,130,246,0.2), transparent 50%),
+        linear-gradient(135deg, #020617, #020617, #020617, #0f172a);
+}
+
+/* ===== BADGE ===== */
+.badge {
+    display: inline-block;
+    background: rgba(16,185,129,0.1);
+    color: #10b981;
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    border: 1px solid #10b981;
+}
+
+/* ===== HEADER ===== */
+.header {
+    display: flex;
+    gap: 30px;
+}
+
+.left-box {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 15px;
+    width: 240px;
+}
+
+.left-box h3 {
+    font-size: 12px;
+    color: #38bdf8;
+}
+
+.left-box p {
+    font-size: 13px;
+}
+
+.line {
+    height: 1px;
+    background: #334155;
+    margin: 8px 0;
+}
+
+.right {
+    flex: 1;
+}
+
+.title {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.desc {
+    color: #94a3b8;
+    margin-top: 10px;
+    font-size: 13px;
+}
+
+/* ===== STATS ===== */
+.stats {
+    display: flex;
+    gap: 30px;
+    margin-top: 25px;
+}
+
+.big {
+    font-size: 36px;
+    font-weight: bold;
+}
+
+/* ===== SCORE ===== */
+.score-circle {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    border: 10px solid #10b981;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+/* ===== INSIGHT ===== */
+.insight {
+    margin-top: 20px;
+    padding: 12px;
+    background: rgba(16,185,129,0.1);
+    border-left: 4px solid #10b981;
+    font-size: 13px;
+}
+
+/* ===== CARDS ===== */
+.cards {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.card {
+    flex: 1;
+    background: linear-gradient(145deg, #020617, #0f172a);
+    border: 1px solid #38bdf8;
+    border-radius: 12px;
+    padding: 15px;
+    text-align: center;
+}
+
+/* ===== TABLE ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background: rgba(30,41,59,0.7);
+    backdrop-filter: blur(6px);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+th {
+    background: rgba(2,6,23,0.8);
+    color: #38bdf8;
+    padding: 10px;
+}
+
+td {
+    padding: 8px;
+    border-bottom: 1px solid #334155;
+}
+
+.ok { color: #22c55e; }
+.bad { color: #ef4444; }
+
+/* ===== PAGE BREAK ===== */
+.page-break {
+    page-break-after: always;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ================= PAGE 1 ================= -->
+<div class="page">
+
+<div class="header">
+
+<div class="left-box">
+    <h3>URL</h3>
+    <p>https://tato.com</p>
+
+    <div class="line"></div>
+
+    <h3>Date</h3>
+    <p>20/03/2026 02:08</p>
+
+    <div class="line"></div>
+
+    <h3>Analyste</h3>
+    <p>Scanner</p>
+
+    <div class="line"></div>
+
+    <h3>Fréquence</h3>
+    <p>Mensuel</p>
+</div>
+
+<div class="right">
+
+<div class="badge">🛡 RAPPORT D'INFOGÉRANCE WEB</div>
+
+<div class="title">
+Rapport d'Analyse de Sécurité & Performance
+</div>
+
+<div class="desc">
+Analyse complète du site incluant HTTP, SSL et performance.
+</div>
+
+<div class="stats">
+    <div><div class="big">3</div>Modules</div>
+    <div><div class="big">B</div>Score</div>
+    <div><div class="big">100</div>Points</div>
+</div>
+
+<div class="score-circle">
+    71%
+</div>
+
+<div class="insight">
+
+⚠️ Niveau correct
+
+</div>
+
+</div>
+</div>
+
+<h2 style="margin-top:30px;">📊 Synthèse</h2>
+
+<div class="cards">
+    <div class="card">HTTP<br>17</div>
+    <div class="card">SSL<br>100</div>
+    <div class="card">Speed<br>98</div>
+</div>
+
+</div>
+
+<!-- ================= PAGE 2+ WOW ================= -->
+
+<div class="page-break"></div>
+
+<!-- HTTP -->
+<div class="page-wow">
+<h2>🔐 HTTP</h2>
+
+<table>
+<tr><th>Header</th><th>Status</th><th>Valeur</th></tr>
+
+<tr>
+<td>Content-Security-Policy</td>
+<td class="ok">OK</td>
+<td>upgrade-insecure-requests</td>
+</tr>
+
+<tr>
+<td>X-Frame-Options</td>
+<td class="bad">WEAK</td>
+<td>absent</td>
+</tr>
+
+<tr>
+<td>Strict-Transport-Security</td>
+<td class="bad">WEAK</td>
+<td>absent</td>
+</tr>
+
+<tr>
+<td>X-Content-Type-Options</td>
+<td class="bad">WEAK</td>
+<td>absent</td>
+</tr>
+
+<tr>
+<td>Referrer-Policy</td>
+<td class="bad">WEAK</td>
+<td>absent</td>
+</tr>
+
+<tr>
+<td>Permissions-Policy</td>
+<td class="bad">WEAK</td>
+<td>absent</td>
+</tr>
+
+</table>
+
+</div>
+
+<div class="page-break"></div>
+
+<!-- SSL -->
+<div class="page-wow">
+<h2>🔒 SSL</h2>
+
+<table>
+<tr><th>Champ</th><th>Valeur</th></tr>
+
+<tr>
+<td>common_name</td>
+<td>tato.com</td>
+</tr>
+
+<tr>
+<td>issuer</td>
+<td>Let's Encrypt</td>
+</tr>
+
+<tr>
+<td>expiration_date</td>
+<td>2026-04-26</td>
+</tr>
+
+</table>
+
+</div>
+
+<div class="page-break"></div>
+
+<!-- PAGESPEED -->
+<div class="page-wow">
+<h2>⚡ Performance</h2>
+
+<table>
+<tr><th>Métrique</th><th>Valeur</th></tr>
+
+<tr>
+<td>LCP</td>
+<td>2.4 s</td>
+</tr>
+
+<tr>
+<td>CLS</td>
+<td>0</td>
+</tr>
+
+<tr>
+<td>FCP</td>
+<td>1.0 s</td>
+</tr>
+
+<tr>
+<td>Speed Index</td>
+<td>2.3 s</td>
+</tr>
+
+</table>
+
+</div>
+
+</body>
+</html>

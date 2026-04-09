@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+
+body {
+    background: #020617;
+    color: white;
+    font-family: Arial;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* BOX */
+.box {
+    text-align: center;
+}
+
+/* INPUT */
+input {
+    width: 400px;
+    padding: 15px;
+    font-size: 18px;
+    border-radius: 10px;
+    border: none;
+}
+
+/* BUTTON */
+button {
+    padding: 15px 25px;
+    background: #38bdf8;
+    border: none;
+    border-radius: 10px;
+    margin-left: 10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="box">
+
+    <h1>🔍 Scanner une URL</h1>
+
+    <form method="POST">
+        <input type="text" name="url" placeholder="https://example.com" required>
+        <button type="submit">Scanner</button>
+    </form>
+
+</div>
+
+</body>
+</html>
